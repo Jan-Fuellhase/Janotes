@@ -2,7 +2,7 @@
 
 **A calm, fast, local-first desktop notepad** built with **Tauri v2** and vanilla web technologies.
 
-![Janotes desktop app](assets/screenshot.png)
+![Janotes desktop app](assets/janotes.png)
 
 ## Downloads
 
